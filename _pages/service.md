@@ -7,8 +7,9 @@ layout: subpage
 
 ## Professional Service
   - Organiser
-    - PreTrain 2025: Spotlight on ACL/ICML/ICLR at KCL
-    - Co-Chair of the AACL22-Student Research Workshop
+    - EACL26 - Virtual Infrastructure Chair
+    - AACL26 - Autonomous Research & Recursive Self‑Improvement workshop
+    - AACL22 - Student Research Workshop (Co-chair)
   - Area Chair/Senior Program Committee:
     - ACL,
     - EMNLP
