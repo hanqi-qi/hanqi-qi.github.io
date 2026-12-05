@@ -5,7 +5,7 @@ layout: subpage
 ---
 
 # Teaching  
-
-- Msc Module: AI safety and Privacy, King’s College London (2026 Spring). Content Designer
-- BSc Module: AI and Robotics, King’s College London (2025 Fall). Module Leader
-- Knowledge Exchange Projects (KEP) Master individual projects (2025-2026). Advisor
+- Bsc Individual Projects (2026-2027): "Understanding and Detecting LLM deception". Supervisor
+- Msc Module: Artificial Intelligence Security and Privacy (2026-2027). Content Designer & Module Instructor
+- BSc Module: Artificial Intelligence/Robotics Group Project (2025-2026 & 2026 - 2027). Content Designer & Module Instructor
+- Knowledge Exchange Master individual projects (2025-2026): "Effective and Reliable RAG system for Question Answering". Supervisor
