@@ -40,8 +40,9 @@ layout: subpage
         - Journal of Selected Topics in Signal Processing
 
 ## Invited Talks
-- 11/2026 Invited Feature Speaker and Panelist at <strong>Thomson Reuters–Imperial Frontier AI Research Lab</strong>
+- 11/2026 Invited Feature Speaker for "From Forensics to Foresight: Verifying Internal Reasoning for Trustworthy LLMs " and Panelist at <strong> Thomson Reuters–Imperial Frontier AI Research Lab</strong>
 - 11/2026 Panelist at King’s AI Summit: Agents of Science hosted by <strong> King's Institute for Artificial Intelligence</strong>
+- 03/2026. Master Class at <strong> KCL Safe & Trusted AI CDT" </strong> Representation learning for LLM's interpretability and safety".
 - 02/2026. Invited talk at <strong> University of Queensland </strong>. [Structured Representation Learning for Latent Thinking in LLMs (video)] (https://uq-ds-seminar.github.io/latentLLM-hanqi/)
 - 01/2026. Invited talk at <strong> SUSTech </strong> [Structured Representation Learning for Latent Thinking in LLMs](https://drive.google.com/file/d/1Y0zHazNcY83YqlpYso-nedLjR8VoSAn2/view?usp=sharing)
 - 01/2026. Invited talk at <strong> Nanyang Technological University </strong>. [Structured Representation Learning for Latent Thinking in LLMs](https://drive.google.com/file/d/1Y0zHazNcY83YqlpYso-nedLjR8VoSAn2/view?usp=sharing)
