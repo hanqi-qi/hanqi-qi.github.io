@@ -31,7 +31,7 @@ redirect_from:
   <p style="margin: 8px 0 0;">
     I am recruiting a <strong>2-year postdoc</strong> focusing on
     <strong>LLM interpretability and safety</strong>,
-    starting in <strong>January 2027</strong>.
+    starting in <strong> Early 2027</strong>.
     The project is funded by <strong>Schmidt Science</strong>.
     Please send your CV
     and 1-page research statement to my mailbox
